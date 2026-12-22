@@ -1,5 +1,5 @@
-# Azure Cosmos DB YCSB 1.0.0
-This package is a YCSB implementation to test Azure Cosmos DB (NoSQL API). It is based on YCSB core 0.18.8 and is a port of the `azurecosmos` binding from [mminichino/YCSB](https://github.com/mminichino/YCSB).
+# Azure Cosmos DB YCSB 1.0.1
+This package is a YCSB implementation to test Azure Cosmos DB (NoSQL API). It is based on YCSB core 0.18.9 and is a port of the `azurecosmos` binding from [mminichino/YCSB](https://github.com/mminichino/YCSB).
 
 ## Requirements
 - Java 17 JRE or JDK
@@ -11,7 +11,7 @@ This package is a YCSB implementation to test Azure Cosmos DB (NoSQL API). It is
 ### 1. Set up YCSB
 Download the distribution to begin testing.
 ```
-curl -OLs https://github.com/mminichino/ycsb-cosmos/releases/download/v1.0.0/ycsb-cosmos-1.0.0.zip
+curl -OLs https://github.com/mminichino/ycsb-cosmos/releases/download/v1.0.1/ycsb-cosmos-1.0.1.zip
 ```
 ```
 unzip ycsb-cosmos-1.0.0.zip

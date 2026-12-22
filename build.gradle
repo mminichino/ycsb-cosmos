@@ -11,14 +11,14 @@ plugins {
 }
 
 group = 'com.codelry.util.ycsb.cosmos'
-version = '1.0.0'
+version = '1.0.1'
 
 repositories {
     mavenCentral()
 }
 
 dependencies {
-    implementation 'com.codelry.util.ycsb:ycsb-core:0.18.8'
+    implementation 'com.codelry.util.ycsb:ycsb-core:0.18.9'
     implementation 'com.azure:azure-cosmos:4.83.0'
     implementation 'com.azure:azure-identity:1.19.1'
     implementation 'com.fasterxml.jackson.core:jackson-databind:2.22.3'
